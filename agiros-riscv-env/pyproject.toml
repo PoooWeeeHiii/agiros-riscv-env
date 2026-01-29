@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=65", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agiros-riscv-env"
+version = "0.1.0"
+description = "One-click QEMU RISC-V environment setup"
+readme = "README.md"
+requires-python = ">=3.8"
+authors = [{name = "AGIROS Team"}]
+
+[project.scripts]
+agiros-riscv-env = "setup_qemu_riscv_env:main"
+
+[tool.setuptools]
+package-dir = {"" = "../.."}
+py-modules = ["setup_qemu_riscv_env"]
+include-package-data = true
